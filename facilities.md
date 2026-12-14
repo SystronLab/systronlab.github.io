@@ -55,6 +55,9 @@ wide: true
   </section>
   <section class="facility-category" aria-labelledby="ai-ran-title">
     <h3 id="ai-ran-title">AI-RAN</h3>
-    <p>Further details coming soon.</p>
+    <p>A fully operational AI-RAN testbed featuring NVIDIA Aerial running on an NVIDIA DGX Spark, integrated with a Benetel RAN650 O-RU and a Fibrolan Falcon-RX switch for fronthaul connectivity and timing synchronisation.</p>
+    <figure class="facility-figure">
+      <img src="{{ '/img/5g-ai-ran.jpg' | relative_url }}" alt="Annotated lab bench showing the RAN650 radio and antennas on the left, the Falcon-RX switch in front and the NVIDIA DGX Spark beside the radio power supply at the back" loading="lazy" width="1536" height="1152" {% include image-srcset.html src='/img/5g-ai-ran.jpg' sizes="(max-width: 767px) calc(100vw - 30px), 1110px" %}>
+    </figure>
   </section>
 </section>
